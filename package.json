@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@types/node": "26.1.1",
-    "csv-parse": "7.0.1",
+    "csv-parse": "7.0.2",
     "markdown-it-task-lists": "2.1.1",
     "markdownlint-cli2": "0.23.1",
     "mermaid": "11.16.0",
