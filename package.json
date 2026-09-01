@@ -21,7 +21,7 @@
     "typescript": "7.0.2",
     "vitepress": "1.6.4",
     "vue": "3.5.40",
-    "vue-tsc": "3.3.7",
+    "vue-tsc": "3.3.11",
     "yaml": "2.9.0"
   }
 }
